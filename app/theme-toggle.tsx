@@ -20,7 +20,7 @@ export default function ThemeToggle() {
   function toggleTheme() {
     const nextTheme: Theme = theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = nextTheme;
-    localStorage.setItem("goodtailors-theme", nextTheme);
+    localStorage.setItem("goodtailor-theme", nextTheme);
     setTheme(nextTheme);
   }
 

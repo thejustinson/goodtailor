@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "goodtailors",
-    short_name: "goodtailors",
+    name: "goodtailor",
+    short_name: "goodtailor",
     description: "Business management for tailoring shops and fashion houses",
     start_url: "/",
     display: "standalone",

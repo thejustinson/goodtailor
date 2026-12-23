@@ -1,5 +1,5 @@
-const CACHE_NAME = "goodtailors-shell-v3";
-const SHELL_URLS = ["/", "/icon.svg"];
+const CACHE_NAME = "goodtailor-shell-v4";
+const SHELL_URLS = ["/auth/sign-in", "/icon.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -27,19 +27,20 @@ self.addEventListener("fetch", (event) => {
   if (event.request.mode === "navigate") {
     event.respondWith(
       (async () => {
+        const path = new URL(event.request.url).pathname;
         try {
           const response = await fetch(event.request);
-          if (response.ok) {
+          if (response.ok && path === "/auth/sign-in") {
             try {
               const cache = await caches.open(CACHE_NAME);
-              await cache.put("/", response.clone());
+              await cache.put("/auth/sign-in", response.clone());
             } catch (error) {
               console.error("Could not update the cached app shell.", error);
             }
           }
           return response;
         } catch {
-          const fallback = await caches.match("/");
+          const fallback = await caches.match("/auth/sign-in");
           return fallback || Response.error();
         }
       })()

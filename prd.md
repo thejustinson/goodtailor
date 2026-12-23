@@ -1,7 +1,7 @@
-# goodtailors
+# goodtailor
 ## Product Requirements Document (PRD)
 
-**Product:** goodtailors  
+**Product:** goodtailor  
 **Category:** Vertical SaaS / Business Management Software  
 **Platform:** Web Application + Installable Progressive Web App (PWA)  
 **Framework:** Next.js + TypeScript  
@@ -14,13 +14,13 @@
 
 ## 1.1 Introduction
 
-goodtailors is a business management application designed specifically for tailors, tailoring shops, fashion designers and fashion houses.
+goodtailor is a business management application designed specifically for tailors, tailoring shops, fashion designers and fashion houses.
 
 It provides a centralised platform for managing customers, body measurements, clothing orders, inventory, expenses, invoices, payments and business operations.
 
 The application aims to eliminate fragmented record-keeping methods such as notebooks, spreadsheets, WhatsApp conversations and disconnected financial records.
 
-goodtailors should help tailoring businesses maintain organised customer records, track production, manage resources, monitor financial activities and deliver better customer experiences.
+goodtailor should help tailoring businesses maintain organised customer records, track production, manage resources, monitor financial activities and deliver better customer experiences.
 
 The application will be available as a responsive web application and an installable Progressive Web App (PWA).
 
@@ -36,7 +36,7 @@ To simplify the business side of tailoring so that tailors can focus more on cre
 
 ## 1.4 Target Users
 
-goodtailors supports three primary business configurations.
+goodtailor supports three primary business configurations.
 
 ### A. Independent Tailors
 
@@ -106,7 +106,7 @@ The following metrics should be used to evaluate product adoption and effectiven
 | Order completion | Percentage of orders completed |
 | Payment tracking | Percentage of orders with recorded payment activity |
 | Inventory adoption | Businesses actively recording inventory |
-| Weekly active businesses | Businesses actively using goodtailors weekly |
+| Weekly active businesses | Businesses actively using goodtailor weekly |
 | Retention | Businesses returning after 30 and 90 days |
 | PWA installations | Number of successful installations |
 | Offline usage | Successful offline operations synchronised later |
@@ -382,7 +382,7 @@ Deleting a customer should not silently delete financial or historical transacti
 
 ## 7.1 Overview
 
-Measurement management is a core feature of goodtailors.
+Measurement management is a core feature of goodtailor.
 
 The system should allow tailors to record, organise, retrieve and update body measurements for individual customers.
 
@@ -1073,9 +1073,9 @@ Users should be able to configure notification preferences.
 
 The PWA experience is a core product requirement.
 
-goodtailors should be installable on supported mobile and desktop devices.
+goodtailor should be installable on supported mobile and desktop devices.
 
-An installed goodtailors PWA should feel and behave as close to a native application as reasonably possible within browser and operating system limitations.
+An installed goodtailor PWA should feel and behave as close to a native application as reasonably possible within browser and operating system limitations.
 
 The application must not simply be a website with an installation manifest.
 
@@ -1585,7 +1585,7 @@ The application should follow applicable Nigerian data protection requirements, 
 
 ## 19.1 Design Philosophy
 
-goodtailors should feel like a modern, professional business application.
+goodtailor should feel like a modern, professional business application.
 
 The experience should prioritise clarity, speed and ease of use.
 
@@ -1763,7 +1763,7 @@ The following principles should guide future product decisions.
 
 ### 1. Built for Tailors
 
-goodtailors should use the language and workflows of tailoring businesses rather than forcing users to adapt to generic business software.
+goodtailor should use the language and workflows of tailoring businesses rather than forcing users to adapt to generic business software.
 
 ### 2. One Source of Truth
 
@@ -1797,12 +1797,12 @@ Businesses should be able to adapt the application to their workflows without re
 
 # 25. Final Product Definition
 
-goodtailors is an installable, offline-capable business management platform for independent tailors, tailoring shops and fashion houses.
+goodtailor is an installable, offline-capable business management platform for independent tailors, tailoring shops and fashion houses.
 
 It centralises customer relationships, body measurements, clothing orders, production workflows, inventory, expenses, invoices and payments.
 
 The product provides a unified business workspace that adapts to different business sizes while maintaining a consistent underlying architecture.
 
-Built with Next.js and TypeScript, goodtailors will provide both a responsive web experience and an installable Progressive Web App that delivers a reliable, native-like experience across supported devices.
+Built with Next.js and TypeScript, goodtailor will provide both a responsive web experience and an installable Progressive Web App that delivers a reliable, native-like experience across supported devices.
 
-**goodtailors: Everything your tailoring business needs, in one place.**
+**goodtailor: Everything your tailoring business needs, in one place.**

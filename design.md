@@ -1,9 +1,9 @@
-# goodtailors
+# goodtailor
 ## Product Design System & UI/UX Guidelines
 
 **Document:** Design Specification  
 **Version:** 1.0  
-**Product:** goodtailors  
+**Product:** goodtailor  
 **Framework:** Next.js + TypeScript  
 **Design Approach:** Mobile-first, responsive, PWA-first  
 **Default Theme:** Dark
@@ -14,7 +14,7 @@
 
 ## 1.1 Design Philosophy
 
-goodtailors should feel like a modern, approachable and dependable business application.
+goodtailor should feel like a modern, approachable and dependable business application.
 
 The interface should balance the professionalism expected of business management software with the warmth and creativity associated with the fashion and tailoring industry.
 
@@ -52,7 +52,7 @@ All modules should share the same design language, interaction patterns and comp
 
 ### Visual personality
 
-The yellow and green brand colours should give goodtailors a recognisable identity.
+The yellow and green brand colours should give goodtailor a recognisable identity.
 
 ### Native-like experience
 
@@ -64,16 +64,16 @@ The installed PWA should feel like an application rather than a website displaye
 
 ## 2.1 Brand Name
 
-goodtailors
+goodtailor
 
 The brand name should always be written in lowercase in the interface and general brand communication.
 
 Preferred:
-- goodtailors
+- goodtailor
 
 Avoid:
-- GoodTailors
-- GOODTAILORS
+- goodtailor
+- goodtailor
 - Good Tailors
 
 ## 2.2 Brand Personality
@@ -232,7 +232,7 @@ Theme switching must not require a full application reload.
 
 ## 4.1 Font Families
 
-goodtailors uses two Google Fonts:
+goodtailor uses two Google Fonts:
 
 ### Fjalla One
 
@@ -354,7 +354,7 @@ The desktop interface should use a persistent sidebar and a flexible main conten
 ### Sidebar
 
 Contains:
-- goodtailors wordmark.
+- goodtailor wordmark.
 - Business switcher.
 - Primary navigation.
 - Secondary navigation.
@@ -783,7 +783,7 @@ Never display raw technical errors to users.
 
 Provide a contextual installation experience.
 
-On supported browsers, users should be able to install goodtailors from within the application.
+On supported browsers, users should be able to install goodtailor from within the application.
 
 For iOS/iPadOS, provide instructions for adding the application to the Home Screen.
 
@@ -1069,7 +1069,7 @@ The design system is considered implemented when:
 
 # 18. Final Design Direction
 
-goodtailors should look and feel like a thoughtfully designed tool for people who take their craft and business seriously.
+goodtailor should look and feel like a thoughtfully designed tool for people who take their craft and business seriously.
 
 The dark theme should establish a distinctive visual identity, while yellow and green bring warmth, energy and clarity.
 
@@ -1079,4 +1079,4 @@ Host Grotesk should make the application comfortable to use throughout long work
 
 The result should be a product that feels professional without being intimidating, modern without being complicated, and powerful without being overwhelming.
 
-**goodtailors — Made for the business behind the craft.**
+**goodtailor — Made for the business behind the craft.**

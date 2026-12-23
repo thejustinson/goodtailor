@@ -15,16 +15,16 @@ const fjallaOne = Fjalla_One({
 
 export const metadata: Metadata = {
   title: {
-    default: "goodtailors",
-    template: "%s | goodtailors",
+    default: "goodtailor",
+    template: "%s | goodtailor",
   },
   description: "Business management for tailoring shops and fashion houses",
   manifest: "/manifest.webmanifest",
-  applicationName: "goodtailors",
+  applicationName: "goodtailor",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "goodtailors",
+    title: "goodtailor",
   },
 };
 
@@ -37,7 +37,7 @@ export const viewport: Viewport = {
 
 const themeScript = `
   try {
-    const preference = localStorage.getItem("goodtailors-theme");
+    const preference = localStorage.getItem("goodtailor-theme");
     const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
     const resolved = preference === "system" || !preference
       ? (systemDark ? "dark" : "light")
