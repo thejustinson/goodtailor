@@ -2,9 +2,12 @@ import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
 import { auth } from "@/lib/auth/server";
 import { canAccessCustomers } from "@/lib/customer-permissions";
+import { canAccessMeasurements } from "@/lib/measurement-permissions";
 import { getBusinessContext } from "@/lib/businesses";
 import DashboardSkeleton from "../../dashboard-skeleton";
 import WorkspaceShell from "../../workspace-shell";
+import CustomerAccountLinkControl from "./customer-account-link-control";
+import CustomerMeasurementsPanel from "./customer-measurements-panel";
 import CustomerProfile from "./customer-profile";
 
 const uuidPattern =
@@ -55,6 +58,13 @@ async function CustomerPageContent({
           canUpdate={canAccessCustomers(activeBusiness.role, "update")}
           canArchive={canAccessCustomers(activeBusiness.role, "archive")}
         />
+        {canAccessCustomers(activeBusiness.role, "link") && (
+          <CustomerAccountLinkControl customerId={customerId} />
+        )}
+        {canAccessCustomers(activeBusiness.role, "read") &&
+          canAccessMeasurements(activeBusiness.role, "read_shared") && (
+            <CustomerMeasurementsPanel customerId={customerId} />
+          )}
       </div>
     </WorkspaceShell>
   );

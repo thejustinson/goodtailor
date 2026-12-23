@@ -21,6 +21,7 @@ export async function getBusinessContext(userId: string): Promise<{
     FROM business_memberships AS m
     INNER JOIN businesses AS b ON b.id = m.business_id
     WHERE m.user_id = ${userId}
+      AND m.status = 'active'
     ORDER BY m.created_at, b.name
   `;
   const businesses = rows.map((row) => ({

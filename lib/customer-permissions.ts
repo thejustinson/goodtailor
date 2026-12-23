@@ -1,36 +1,23 @@
-export type CustomerPermission = "read" | "create" | "update" | "archive";
+import { hasBusinessPermission, type BusinessPermission } from "./permissions";
 
-type BusinessRole =
-  | "owner"
-  | "administrator"
-  | "manager"
-  | "tailor_staff"
-  | "accountant";
+export type CustomerPermission =
+  | "read"
+  | "create"
+  | "update"
+  | "archive"
+  | "link";
 
-const customerPermissions: Record<BusinessRole, readonly CustomerPermission[]> = {
-  owner: ["read", "create", "update", "archive"],
-  administrator: ["read", "create", "update", "archive"],
-  manager: ["read", "create", "update", "archive"],
-  tailor_staff: ["read", "create", "update", "archive"],
-  accountant: ["read"],
+const permissionMap: Record<CustomerPermission, BusinessPermission> = {
+  read: "customers:read",
+  create: "customers:create",
+  update: "customers:update",
+  archive: "customers:archive",
+  link: "customers:link",
 };
-
-function isBusinessRole(role: string): role is BusinessRole {
-  switch (role) {
-    case "owner":
-    case "administrator":
-    case "manager":
-    case "tailor_staff":
-    case "accountant":
-      return true;
-    default:
-      return false;
-  }
-}
 
 export function canAccessCustomers(
   role: string,
   permission: CustomerPermission,
 ): boolean {
-  return isBusinessRole(role) && customerPermissions[role].includes(permission);
+  return hasBusinessPermission(role, permissionMap[permission]);
 }

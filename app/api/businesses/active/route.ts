@@ -32,6 +32,7 @@ export async function POST(request: Request) {
       FROM business_memberships
       WHERE business_id = ${businessId}::uuid
         AND user_id = ${session.user.id}
+        AND status = 'active'
       LIMIT 1
     `;
 

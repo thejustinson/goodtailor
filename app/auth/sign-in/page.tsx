@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import GoogleSignInButton from "./google-sign-in-button";
 
 export const metadata: Metadata = {
@@ -23,6 +24,9 @@ export default function SignInPage() {
         <GoogleSignInButton />
         <p className="auth-note">
           Your business dashboard is only available after you sign in.
+        </p>
+        <p className="auth-account-switch">
+          Are you a customer? <Link href="/auth/customer-sign-in">Sign in to your account</Link>
         </p>
       </section>
     </main>

@@ -3,7 +3,11 @@
 import { useState } from "react";
 import { authClient } from "@/lib/auth/client";
 
-export default function GoogleSignInButton() {
+export default function GoogleSignInButton({
+  callbackURL = "/",
+}: {
+  callbackURL?: string;
+}) {
   const [pending, setPending] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
@@ -14,7 +18,7 @@ export default function GoogleSignInButton() {
     try {
       const { error } = await authClient.signIn.social({
         provider: "google",
-        callbackURL: "/",
+        callbackURL,
       });
 
       if (error) {

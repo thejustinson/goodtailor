@@ -2,12 +2,12 @@ import {
   Boxes,
   CircleHelp,
   LayoutDashboard,
-  MoreHorizontal,
   PackagePlus,
   ReceiptText,
   Search,
   Settings,
   ShoppingBag,
+  UserRound,
   Users,
   WalletCards,
 } from "lucide-react";
@@ -25,7 +25,7 @@ export default function WorkspaceShell({
   activeBusiness,
 }: {
   children: ReactNode;
-  activeSection: "dashboard" | "customers";
+  activeSection: "dashboard" | "customers" | "settings";
   businesses: BusinessSummary[];
   activeBusiness: BusinessSummary;
 }) {
@@ -79,10 +79,14 @@ export default function WorkspaceShell({
             <ReceiptText size={19} />
             <span>Invoices</span>
           </a>
-          <a className="nav-item" href="#settings">
+          <Link
+            className={`nav-item${activeSection === "settings" ? " active" : ""}`}
+            href="/settings"
+            aria-current={activeSection === "settings" ? "page" : undefined}
+          >
             <Settings size={19} />
             <span>Settings</span>
-          </a>
+          </Link>
         </nav>
 
         <div className="sidebar-footer">
@@ -105,6 +109,14 @@ export default function WorkspaceShell({
             <kbd>⌘ K</kbd>
           </span>
           <div className="topbar-actions">
+            <Link
+              className="icon-button customer-account-nav-link"
+              href="/account"
+              aria-label="My customer account"
+              title="My customer account"
+            >
+              <UserRound size={20} aria-hidden="true" />
+            </Link>
             <SignOutButton compact />
             <ThemeToggle />
           </div>
@@ -139,10 +151,15 @@ export default function WorkspaceShell({
           <Boxes size={20} />
           <span>Inventory</span>
         </a>
-        <button className="bottom-nav-item" type="button" aria-label="More navigation">
-          <MoreHorizontal size={20} aria-hidden="true" />
-          <span>More</span>
-        </button>
+        <Link
+          className={`bottom-nav-item${activeSection === "settings" ? " active" : ""}`}
+          href="/settings"
+          aria-current={activeSection === "settings" ? "page" : undefined}
+          aria-label="Settings"
+        >
+          <Settings size={20} aria-hidden="true" />
+          <span>Settings</span>
+        </Link>
       </nav>
     </div>
   );
